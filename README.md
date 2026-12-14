@@ -138,7 +138,3 @@ ssc install estout
 
 **Srijayalakshmi Venkatesh** (AU2518019)
 M.S. Economics 2025–27, Amrut Mody School of Management, Ahmedabad University
-
-## License
-
-*Add a license of your choice (e.g., MIT for code, CC BY 4.0 for the report). Check the terms of the underlying school and census datasets before redistributing them.*
